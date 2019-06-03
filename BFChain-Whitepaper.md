@@ -58,9 +58,10 @@ c.  Bitcoin has SPV (Simplified Payment Verification) concept that the implement
 > }
 
 <br/>
-"difficulty": "0×400" in binary system，we can setup the difficulty for the block. If it is too hard, the CPU mining will be difficult. We setup an easy one on purpose.<br/>
+"difficulty": "0×400" in binary system，we can setup the difficulty for the block. If it is too hard, the CPU mining will be difficult. We setup an easy one on purpose.<br/><br/>
 
 ![](https://github.com/wengerwu/BFblockchain/blob/master/p4.png)
+
 <br/><br/>
 
 **1.3 BFcoin's Unit of Measurement**

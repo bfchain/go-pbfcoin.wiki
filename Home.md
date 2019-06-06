@@ -6,4 +6,4 @@ This is the community maintained wiki covering all sorts of information about th
 
 
 ## Download
-See [here](https://www.bfchain.org/dl).
+See [here](http://paybf.com.cn/Website/Case/Detail/14).
